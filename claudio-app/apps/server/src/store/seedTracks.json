@@ -1,0 +1,93 @@
+[
+  {
+    "id": "local-silent-window",
+    "title": "Midnight Whisper",
+    "artist": "Luson",
+    "album": "Radio DD",
+    "durationSec": 20,
+    "source": "local",
+    "audioUrl": "/api/music/demo/local-silent-window",
+    "tags": ["ambient", "soft", "night"],
+    "mood": ["relax", "quiet", "late-night"],
+    "lyrics": [
+      { "timeSec": 0, "text": "风 穿过了城市的缝隙" },
+      { "timeSec": 4, "text": "带来一丝远方的气息" },
+      { "timeSec": 8, "text": "夜 像一块柔软的海" },
+      { "timeSec": 12, "text": "浪 推着光缓缓靠近" },
+      { "timeSec": 16, "text": "只想此刻停在这里" }
+    ]
+  },
+  {
+    "id": "local-blue-neon",
+    "title": "Falling Into Light",
+    "artist": "Helios North",
+    "album": "Radio DD",
+    "durationSec": 22,
+    "source": "local",
+    "audioUrl": "/api/music/demo/local-blue-neon",
+    "tags": ["electronic", "dream", "glow"],
+    "mood": ["focus", "warm", "drift"],
+    "lyrics": [
+      { "timeSec": 0, "text": "我站在时间的岸边" },
+      { "timeSec": 4, "text": "听 星星慢慢说话" },
+      { "timeSec": 8, "text": "Now I'm falling into light" },
+      { "timeSec": 12, "text": "心 也跟着轻轻浮起" },
+      { "timeSec": 16, "text": "在无人的港湾里" },
+      { "timeSec": 20, "text": "我们与影子共舞" }
+    ]
+  },
+  {
+    "id": "local-rain-notes",
+    "title": "Quiet Rain Notes",
+    "artist": "Aoi Room",
+    "album": "Radio DD",
+    "durationSec": 18,
+    "source": "local",
+    "audioUrl": "/api/music/demo/local-rain-notes",
+    "tags": ["piano", "rain", "gentle"],
+    "mood": ["rain", "reflective", "soft"],
+    "lyrics": [
+      { "timeSec": 0, "text": "雨点落在窗边" },
+      { "timeSec": 4, "text": "像有人轻声提醒" },
+      { "timeSec": 8, "text": "别急着回答世界" },
+      { "timeSec": 12, "text": "先把呼吸放平" },
+      { "timeSec": 16, "text": "然后继续向前" }
+    ]
+  },
+  {
+    "id": "local-after-hours",
+    "title": "After Hours Drift",
+    "artist": "DD Archive",
+    "album": "Radio DD",
+    "durationSec": 24,
+    "source": "local",
+    "audioUrl": "/api/music/demo/local-after-hours",
+    "tags": ["downtempo", "cinematic", "low"],
+    "mood": ["late-night", "private", "calm"],
+    "lyrics": [
+      { "timeSec": 0, "text": "灯光收进街角" },
+      { "timeSec": 5, "text": "城市只剩低频心跳" },
+      { "timeSec": 10, "text": "我把声音调得很轻" },
+      { "timeSec": 15, "text": "让夜色慢慢靠近" },
+      { "timeSec": 20, "text": "直到梦也变得透明" }
+    ]
+  },
+  {
+    "id": "local-quiet-room",
+    "title": "Small Room Signal",
+    "artist": "Claudio Demo",
+    "album": "Radio DD",
+    "durationSec": 21,
+    "source": "local",
+    "audioUrl": "/api/music/demo/local-quiet-room",
+    "tags": ["indie", "vocal", "room"],
+    "mood": ["romance", "soft", "close"],
+    "lyrics": [
+      { "timeSec": 0, "text": "小小房间里有一束光" },
+      { "timeSec": 4, "text": "把沉默照得很柔软" },
+      { "timeSec": 8, "text": "你不用急着说愿望" },
+      { "timeSec": 12, "text": "我会把旋律放慢" },
+      { "timeSec": 16, "text": "陪你走过这段夜晚" }
+    ]
+  }
+]

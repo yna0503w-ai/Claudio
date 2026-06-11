@@ -1,0 +1,12 @@
+node_modules/
+dist/
+.vite/
+coverage/
+.env
+*.local
+apps/server/.cache/
+apps/web/test-results/
+apps/web/playwright-report/
+.logs/
+.playwright-cli/
+output/playwright/

@@ -1,0 +1,23 @@
+{
+  "name": "claudio-app",
+  "private": true,
+  "type": "module",
+  "workspaces": [
+    "apps/*"
+  ],
+  "scripts": {
+    "dev": "concurrently -k -n server,web -c green,cyan \"npm run dev -w @claudio/server\" \"npm run dev -w @claudio/web\"",
+    "dev:web": "npm run dev -w @claudio/web",
+    "dev:server": "npm run dev -w @claudio/server",
+    "dev:desktop": "npm run dev -w @claudio/desktop",
+    "desktop:dev": "concurrently -k -n server,web,desktop -c green,cyan,magenta \"npm run dev -w @claudio/server\" \"npm run dev -w @claudio/web\" \"wait-on tcp:8765 http://localhost:5174 && npm run dev -w @claudio/desktop\"",
+    "test": "npm run test --workspaces --if-present",
+    "lint": "npm run lint --workspaces --if-present",
+    "build": "npm run build --workspaces --if-present"
+  },
+  "devDependencies": {
+    "concurrently": "^9.2.1",
+    "typescript": "^5.9.3",
+    "wait-on": "^9.0.10"
+  }
+}

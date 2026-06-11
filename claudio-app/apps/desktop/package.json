@@ -1,0 +1,15 @@
+{
+  "name": "@claudio/desktop",
+  "private": true,
+  "type": "module",
+  "main": "src/main.mjs",
+  "scripts": {
+    "dev": "electron .",
+    "build": "node --check src/config.mjs && node --check src/main.mjs",
+    "test": "node --test src/config.test.mjs",
+    "lint": "npm run build"
+  },
+  "devDependencies": {
+    "electron": "^31.0.0"
+  }
+}

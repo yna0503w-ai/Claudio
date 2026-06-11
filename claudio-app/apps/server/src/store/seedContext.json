@@ -1,0 +1,22 @@
+{
+  "weather": {
+    "condition": "clear",
+    "temperatureC": 22,
+    "sunset": "18:56"
+  },
+  "schedule": [
+    {
+      "start": "09:30",
+      "end": "11:30",
+      "label": "集中作業",
+      "device": "headphones"
+    },
+    {
+      "start": "21:00",
+      "end": "23:00",
+      "label": "夜の制作",
+      "device": "local"
+    }
+  ]
+}
+
